@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Gabriel Haro Vargas" />
-
-<br />
-
-<img src="https://avatars.githubusercontent.com/u/229482301?s=400&amp;u=ed131431b8f9bfc1005d37f94c865f1fc09542ac&amp;v=4" width="112" height="112" alt="Foto de perfil de Gabriel Haro Vargas" />
-
-**Lo que más disfruto como desarrollador es crear aplicaciones web, diseñar APIs REST y trabajar con bases de datos.**
+<img src="./assets/header.svg" width="100%" alt="Gabriel Haro Vargas. Me interesa el análisis funcional, el frontend y el backend. Me gusta entender cómo trabaja un equipo, diseñar interfaces y conectar aplicaciones con APIs REST y bases de datos. Uso JavaScript, SQL, React, Next.js, Node.js y Express." />
 
 </div>
 

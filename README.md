@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Gabriel Haro Vargas. Me interesa el análisis funcional, el frontend y el backend. Me gusta entender cómo trabaja un equipo, diseñar interfaces y conectar aplicaciones con APIs REST y bases de datos. Uso JavaScript, SQL, React, Next.js, Node.js y Express." />
+<img src="./assets/perfil-gabriel.svg" width="100%" alt="Gabriel Haro Vargas. Me interesa el análisis funcional, el frontend y el backend. Me gusta entender cómo trabaja un equipo, diseñar interfaces y conectar aplicaciones con APIs REST y bases de datos. Uso JavaScript, SQL, React, Next.js, Node.js y Express." />
 
 </div>
 

@@ -1,17 +1,14 @@
 <div align="center">
 
-# Gabriel Haro Vargas
+<img src="./assets/header.svg" width="100%" alt="Gabriel Haro Vargas" />
 
-**Desarrollo web y móvil · Tecsup · Lima, Perú**
+<br />
 
-![Prácticas preprofesionales](https://img.shields.io/badge/Disponible-Pr%C3%A1cticas_preprofesionales-007F86?style=for-the-badge)
-![Tecsup](https://img.shields.io/badge/Tecsup-Dise%C3%B1o_y_Desarrollo_de_Software-182C45?style=for-the-badge)
+<img src="https://avatars.githubusercontent.com/u/229482301?v=4" width="112" height="112" alt="Foto de perfil de Gabriel Haro Vargas" />
+
+**Lo que más disfruto como desarrollador es crear aplicaciones web, diseñar APIs REST y trabajar con bases de datos.**
 
 </div>
-
-## Sobre mí
-
-Estudio Diseño y Desarrollo de Software en Tecsup. Me interesa entender cómo trabaja un equipo y convertir esos procesos en interfaces, APIs y bases de datos. Busco prácticas preprofesionales en desarrollo web, backend, análisis funcional o bases de datos.
 
 ## Proyectos destacados
 

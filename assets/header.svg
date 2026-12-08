@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 154" role="img" aria-labelledby="title">
+<title id="title">Gabriel Haro Vargas</title>
+<defs>
+  <linearGradient id="edge"><stop stop-color="#12e5c1"/><stop offset=".5" stop-color="#6785ff"/><stop offset="1" stop-color="#dc70f8"/></linearGradient>
+  <linearGradient id="bg"><stop stop-color="#101d2f"/><stop offset="1" stop-color="#231337"/></linearGradient>
+</defs>
+<rect x="2" y="2" width="876" height="150" rx="23" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<path d="M30 40h52m-52 0v31m820 43h-52m52 0V83" fill="none" stroke="url(#edge)" stroke-width="3" stroke-linecap="round"/>
+<path d="m64 93 15 11-15 11m752-76-15 11 15 11" fill="none" stroke="url(#edge)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="440" y="85" fill="#f8faff" font-family="sans-serif" font-weight="700" font-size="40" text-anchor="middle">Gabriel Haro Vargas</text>
+<rect x="388" y="104" width="104" height="3" rx="1.5" fill="url(#edge)"/>
+</svg>
